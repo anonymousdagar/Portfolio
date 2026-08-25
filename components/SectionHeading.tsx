@@ -1,0 +1,1 @@
+export function SectionHeading({eyebrow,title,body}:{eyebrow:string;title:string;body?:string}){return <div className="mb-10 max-w-2xl"><p className="eyebrow mb-3">{eyebrow}</p><h2 className="font-display text-3xl font-semibold tracking-tight sm:text-5xl">{title}</h2>{body&&<p className="mt-4 text-slate-400 leading-7">{body}</p>}</div>}

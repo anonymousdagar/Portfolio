@@ -1,0 +1,2 @@
+import {ArrowDown,ArrowRight} from "lucide-react";
+export function ProjectArchitecture({steps}:{steps:string[]}){return <div className="grid gap-3 md:grid-cols-[repeat(auto-fit,minmax(120px,1fr))]">{steps.map((s,i)=><div key={`${s}-${i}`} className="contents"><div className="card grid min-h-24 place-items-center p-4 text-center text-sm font-medium">{s}</div>{i<steps.length-1&&<div className="grid place-items-center text-cyan md:w-5"><ArrowDown className="md:hidden" size={18}/><ArrowRight className="hidden md:block" size={18}/></div>}</div>)}</div>}

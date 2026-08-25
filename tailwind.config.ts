@@ -1,0 +1,2 @@
+import type { Config } from "tailwindcss";
+export default {content:["./app/**/*.{ts,tsx}","./components/**/*.{ts,tsx}"],theme:{extend:{colors:{ink:"#070b14",panel:"#0d1422",cyan:"#63e6ff"},fontFamily:{sans:["var(--font-inter)","sans-serif"],display:["var(--font-space)","sans-serif"]},backgroundImage:{grid:"linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)"}}},plugins:[]} satisfies Config;

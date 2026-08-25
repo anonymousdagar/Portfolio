@@ -1,0 +1,1 @@
+export const education=[{degree:"B.Tech",specialization:"Mechanical Engineering",university:"National Institute of Technology Kurukshetra",startYear:"2018",endYear:"2022",detail:"GPA: 8.2 / 10"},{degree:"MSc",specialization:"[ADD MSC SPECIALIZATION]",university:"[ADD UNIVERSITY]",startYear:"[ADD START YEAR]",endYear:"[ADD EXPECTED COMPLETION YEAR]",detail:""}];
